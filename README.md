@@ -1,13 +1,13 @@
 
-# 📚 Books List Management
+# 📚 Books List Management App
 
 ## 🔷🔹 Description
 
-A modern application built with **React** for managing a list of books.
+A responsive application built with **React** for managing a list of books.
 
-Users can **add, view, edit, and delete books** through an interactive and responsive interface powered by a local API.
+Users can **add, view, edit, and delete books** through an interactive interface powered by a local API.
 
-This project demonstrates **real-world React concepts**, including component architecture, asynchronous data handling, UI state management, and clean design patterns.
+This project demonstrates practical React concepts, including component architecture, asynchronous data handling, state management, and reusable components.
 
 ---
 
@@ -32,7 +32,7 @@ This project demonstrates **real-world React concepts**, including component arc
 * **JavaScript (ES6+)**
 * **CSS Modules**
 * **Fetch API**
-* **JSON Server (Local API)**
+* **JSON Server v1.0.0-beta.3 (Local API)**
 
 ---
 
@@ -40,7 +40,7 @@ This project demonstrates **real-world React concepts**, including component arc
 
 View the Project Demo
 
-[▶️ Watch the Project Demo on YouTube](https://youtu.be/UCHBwZax5_s)
+[▶️ Watch the Book List Management Application in Action (YouTube)](https://youtu.be/UCHBwZax5_s)
 
 ---
 
@@ -53,6 +53,7 @@ books-list-management/
 │   └── index.html
 ├── data/
 │   └── db.json
+├── images/
 ├── src/
 │   ├── component/
 │   │   ├── Book-List-Manager/
@@ -70,6 +71,7 @@ books-list-management/
 │   └── index.css
 ├── .gitignore
 ├── package.json
+├── package-lock.json
 └── README.md
 ```
 
@@ -204,12 +206,12 @@ The application communicates with JSON Server using the Fetch API.
 
 ### 🔹 Author
 
-Developed as a React learning project to practice:
+Developed as a React learning project, focusing on:
 
 * Component architecture
-* Async operations
-* UI/UX improvements
-* State management patterns
+* Asynchronous data handling
+* UI/UX development
+* State management
 
 ---
 
