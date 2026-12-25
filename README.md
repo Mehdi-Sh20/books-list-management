@@ -36,9 +36,7 @@ This project demonstrates practical React concepts, including component architec
 
 ---
 
-### 🔗 Project Demo
-
-View the Project Demo
+### 🔹 Project Demo
 
 [▶️ Watch the Book List Management Application in Action (YouTube)](https://youtu.be/UCHBwZax5_s)
 
@@ -115,8 +113,8 @@ npm run dev
 ```
 
 > 🔹 Run JSON Server and the React application in two separate terminals.
-> JSON Server uses port `3000`, while React runs on port `3001`
-> if port `3000` is already occupied.
+> JSON Server runs on port `3000`. React automatically uses port `3001`
+> because port `3000` is already occupied.
 
 | Purpose | Address |
 |---|---|
@@ -128,7 +126,7 @@ npm run dev
 ### 🌐 API Endpoint
 
 ```
-http://localhost:3001/books
+http://localhost:3000/books
 ```
 
 ---
