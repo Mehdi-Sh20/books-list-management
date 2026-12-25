@@ -32,11 +32,11 @@ This project demonstrates practical React concepts, including component architec
 * **JavaScript (ES6+)**
 * **CSS Modules**
 * **Fetch API**
-* **JSON Server v1.0.0-beta.3 (Local API)**
+* **JSON Server (v1.0.0-beta.3)**
 
 ---
 
-### 🔗 Live Project Demo
+### 🔗 Project Demo
 
 View the Project Demo
 
@@ -226,14 +226,15 @@ Developed as a React learning project, focusing on:
 ---
 ![Modal View](images/modal-dropdown-category.png)
 ---
-![Modal View](images/hidden-list-nptification.jpg)
+![Hidden Book List Notification](images/hidden-list-nptification.jpg)
 ---
-#### Responsive views
+#### Responsive Views
 
 ![Tablet View - Books List](images/responsive-tablet-books-list.jpg)
 ---
-![Tablet View - Books List](images/responsive-tablet-modal.jpg)
+![Tablet View - Modal](images/responsive-tablet-modal.jpg)
 ---
 ![Mobile View - Books List](images/responsive-mobile-book-list.jpg)
 ---
 ![Mobile View - Modal](images/responsive-mobile-modal.jpg)
+
