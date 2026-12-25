@@ -118,12 +118,17 @@ npm run dev
 > JSON Server uses port `3000`, while React runs on port `3001`
 > if port `3000` is already occupied.
 
+| Purpose | Address |
+|---|---|
+| React application | `http://localhost:3001/` |
+| JSON Server API | `http://localhost:3000/books` |
+
 ---
 
 ### 🌐 API Endpoint
 
 ```
-http://localhost:3000/books
+http://localhost:3001/books
 ```
 
 ---
