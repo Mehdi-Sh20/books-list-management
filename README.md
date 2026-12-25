@@ -1,5 +1,5 @@
 
-# 📚 Book List Management
+# 📚 Books List Management
 
 ## 🔷🔹 Description
 
@@ -215,7 +215,7 @@ Developed as a React learning project to practice:
 
 ### 📸 Screenshots
 
-### Desktop Views
+#### Desktop Views
 ![Books List](images/books-list.jpg)
 ---
 ![Book List](images/books-list-add-notification.jpg)
@@ -230,7 +230,7 @@ Developed as a React learning project to practice:
 
 ![Tablet View - Books List](images/responsive-tablet-books-list.jpg)
 ---
-![Tablet View - Books List](images/responsive-tablet-books-list-hidden.jpg)
+![Tablet View - Books List](images/responsive-tablet-modal.jpg)
 ---
 ![Mobile View - Books List](images/responsive-mobile-book-list.jpg)
 ---
