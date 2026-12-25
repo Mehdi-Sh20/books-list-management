@@ -1,0 +1,85 @@
+
+.titleHead {
+    max-width: 550px;
+    margin: auto;
+}
+.subtitle{
+    max-width: 500px;
+    margin: auto;
+    border: 1px solid #049c06;
+}
+.title_list, 
+.titleHead .subtitle{
+    background-color: rgb(227, 227, 227);
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+    margin: 10px;
+}
+.title_list {
+    border: 1px solid blue;
+}
+.titleHead .title_list {
+    font-size: 1.8em;
+    color: #22249b;
+}
+.titleHead .subtitle {
+    font-size: 1.5em;
+} 
+.default {
+    color: #0b9daa;
+}
+.success {
+    color: #049c06;
+} 
+.delete {
+    color: #d00202;
+}
+.edit {
+    color: rgb(164, 167, 9);
+}
+@media (max-width: 768px) {
+    .titleHead {
+        max-width: 450px;
+    }
+    .titleHead .title_list {
+        font-size: 1.5em;
+    }
+    .subtitle{
+        max-width: 400px;
+    }
+    .title_list, 
+    .titleHead .subtitle{
+        height: 55px;
+    }
+    .titleHead .subtitle {
+        font-size: 1.3em;
+        border: 1px solid #05a608;
+    } 
+ }
+@media (max-width: 576px) { 
+    .titleHead .title_list {
+        font-size:1.3em;
+    }
+    .titleHead {
+        max-width: 85%;
+    }
+}
+@media (max-width: 480px) {
+    .titleHead .title_list {
+        font-size:1.1em;
+    }
+    .titleHead .subtitle {
+        font-size:1.1em;
+    }
+    .titleHead .title_list, 
+    .titleHead .subtitle {
+        padding: 6px;
+    }
+    .title_list, 
+    .titleHead .subtitle {
+        margin-top: 2px;
+    }
+}

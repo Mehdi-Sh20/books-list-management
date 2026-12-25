@@ -1,0 +1,138 @@
+
+.form {
+    margin-top: 10px;
+}
+.new_event_form label,
+.new_event_form input {
+    display: block;
+    text-align: left;
+    width: 350px;
+    margin: 5px auto;
+    padding: 3px;
+    font-size: 1em;
+}
+.book_name, .book_date {
+    height: 32px;
+}
+.book_name, 
+.book_date {
+    border: 1px solid #3535ff;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.lable {
+    margin-left: 3px;
+}
+.baner_select {
+    display: flex;
+    width: 350px;
+    margin: 0px auto;
+    font-size: 1em;
+}
+.baner_select span {
+    display: block;
+    text-align: left;
+    margin-left: 3px;
+}
+.book_name:focus, 
+.book_date:focus,
+.selection:focus {
+    border-color: #001aff;
+    box-shadow: 0 0 3px 0.5px rgba(20, 0, 201, 0.3);
+}
+.select_wrapper {
+    position: relative;
+    display: inline-block;
+}
+.selection {
+    display: block;
+    margin-top: 5px;
+    padding: 6px 30px 7px 12px;
+    cursor: pointer;
+    border: 1px solid #3535ff;
+    outline: none;
+    border-radius: 2px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    font-size: 14px;
+    appearance: none;               
+    -webkit-appearance: none; 
+    -moz-appearance:none;
+}
+.arrow {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: transform 0.2s ease;
+    pointer-events: none; 
+}
+.rotate {
+    transform: translateY(0%) rotate(-180deg);
+    display: block;
+}
+.selection option {
+    color: #0c0090;
+    text-align: left;
+}
+.button_group {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    margin-top: 15px;
+}
+.sub_btn_a {
+    padding: 10px 12px;
+    background-color: #580e8d;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+.sub_btn_a:hover {
+    background-color: #6f07ba;
+}
+.sub_btn_c {
+    padding: 10px 17px;
+    background-color: #02308c;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+    text-transform: uppercase;
+    transition: background-color 0.4s ease;
+    margin-bottom: 12px;
+}
+.sub_btn_c:hover {
+    background-color: #0044cc;
+}
+@media (max-width: 480px) {
+    .new_event_form label,
+    .new_event_form input{
+        max-width: 100%;
+        font-size: 15px;
+    }
+
+    .new_event_form label,
+    .new_event_form input {
+        padding: 3px;
+        font-size: 1em;
+    }
+    .book_name,
+    .book_date,
+    .selection{
+        width: 100%;
+        font-size: 14px;
+    }
+    .sub_btn_a, .sub_btn_c {
+        width: 100%;
+        max-width: 85%;
+        padding: 8px;
+    }
+    .lable, .baner_select span {
+        font-size: 15px;
+    }
+}

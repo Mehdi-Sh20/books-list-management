@@ -1,0 +1,107 @@
+{
+  "books": [
+    {
+      "title": "Paris in the Shadow of War",
+      "genre": "drama",
+      "date": "2025-01-08",
+      "id": "53e5"
+    },
+    {
+      "id": "5bcd",
+      "title": "And the Downfall of the Romanovs",
+      "genre": "teragic",
+      "date": "2025-07-15"
+    },
+    {
+      "id": "fd4e",
+      "title": "Look What You Made Me Do",
+      "genre": "action",
+      "date": "2024-12-12"
+    },
+    {
+      "id": "835d",
+      "title": "A History of France in 21 Women",
+      "genre": "teragic",
+      "date": "2025-04-28"
+    },
+    {
+      "id": "9a7b",
+      "title": "Hooked: Exclusive Edition",
+      "genre": "western",
+      "date": "2025-08-17"
+    },
+    {
+      "id": "5198",
+      "title": "The Story of Art without Men",
+      "genre": "horror",
+      "date": "2025-02-11"
+    },
+    {
+      "id": "6d93",
+      "title": "The Downfall of the Romanovs",
+      "genre": "teragic",
+      "date": "2025-04-11"
+    },
+    {
+      "id": "4547",
+      "title": "The House at Pooh Corner",
+      "genre": "horror",
+      "date": "2026-03-12"
+    },
+    {
+      "id": "e79f",
+      "title": "The Lion, the Witch and the Wardrobe",
+      "genre": "western",
+      "date": "2024-02-21"
+    },
+    {
+      "id": "f975",
+      "title": "The Uncommon Reader",
+      "genre": "comedy",
+      "date": "2024-11-14"
+    },
+    {
+      "id": "b345",
+      "title": "All Quiet on the Western Front",
+      "genre": "teragic",
+      "date": "2025-02-14"
+    },
+    {
+      "id": "5da8",
+      "title": "The House at Pooh Corner",
+      "genre": "fantasy",
+      "date": "2025-03-11"
+    },
+    {
+      "id": "958c",
+      "title": "Kids, Wait Till You Hear This!",
+      "genre": "drama",
+      "date": "2025-06-24"
+    },
+    {
+      "id": "414c",
+      "title": "The News from Dublin",
+      "genre": "fantasy",
+      "date": "2024-08-25"
+    },
+    {
+      "id": "6ed4",
+      "title": "More: Signed Edition",
+      "genre": "western",
+      "date": "2024-07-04"
+    },
+    {
+      "title": "Book list management",
+      "genre": "romantic",
+      "date": "2026-11-09",
+      "id": "wx3aIy66vEU"
+    },
+    {
+      "title": "A New Life Path for the Future",
+      "genre": "thriller",
+      "date": "2025-08-13",
+      "id": "tYctLzdTxHk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
